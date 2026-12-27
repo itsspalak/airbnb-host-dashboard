@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airbnb Host Revenue Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">a</span><span>hostwise</span></div>
+      <div class="workspace-label">HOST WORKSPACE</div>
+      <nav>
+        <a class="nav-item active" href="#"><span>▦</span> Overview</a>
+        <a class="nav-item" href="#pricing"><span>↗</span> Pricing & demand</a>
+        <a class="nav-item" href="#performance"><span>◷</span> Performance</a>
+        <a class="nav-item" href="#calendar"><span>▣</span> Booking calendar</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div>
+          <strong>Your revenue assistant</strong>
+          <p>Small pricing changes can make a big difference. Check your weekly suggestions.</p>
+          <a href="#recommendations">See recommendations →</a>
+        </div>
+        <div class="profile">
+          <div class="avatar">PJ</div>
+          <div><strong>Priya's Stay</strong><small>Host account</small></div>
+          <span class="dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="crumb">Host workspace <span>/</span> Overview</div>
+        <div class="top-actions"><span class="status-dot"></span> Listing is live <button class="icon-button" aria-label="Notifications">♧</button><div class="avatar small">PJ</div></div>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">MONDAY, OCTOBER 12, 2026</p>
+          <h1>Good morning, Priya <span>✦</span></h1>
+          <p class="subhead">Here's how your listing is doing — and what you can do to earn more.</p>
+        </div>
+        <button class="date-button">Last 30 days <span>⌄</span></button>
+      </section>
+
+      <section class="listing-banner">
+        <img src="https://images.unsplash.com/photo-160021 ser?auto=format&fit=crop&w=160&q=80" alt="" onerror="this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=160&q=80'">
+        <div class="listing-info"><strong>Sunny 1-bedroom near the city</strong><span>Entire home · Bengaluru · 4.89 ★ (128 reviews)</span></div>
+        <div class="listing-tag"><span class="status-dot"></span> Active listing</div>
+        <a href="#performance" class="view-listing">View listing ↗</a>
+      </section>
+
+      <section class="metrics-grid">
+        <article class="metric-card featured">
+          <div class="metric-label">Revenue per available night <span class="info">i</span></div>
+          <div class="metric-value">₹3,420 <span class="trend positive">↑ 8.4%</span></div>
+          <p class="metric-note">Your best measure of how well your listing earns</p>
+          <div class="mini-bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:43%"></i><i style="height:58%"></i><i style="height:52%"></i><i style="height:68%"></i><i style="height:75%"></i><i style="height:61%"></i><i style="height:85%"></i><i style="height:72%"></i><i style="height:90%"></i><i style="height:100%"></i></div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-label">Total earnings <span class="info">i</span></div>
+          <div class="metric-value">₹1,02,600 <span class="trend positive">↑ 12%</span></div>
+          <p class="metric-note">vs. ₹91,600 last month</p>
+          <div class="metric-bottom"><span class="tiny-line green">↗</span><span>Trending up</span></div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-label">Occupancy rate <span class="info">i</span></div>
+          <div class="metric-value">76% <span class="trend positive">↑ 5 pts</span></div>
+          <p class="metric-note">23 of 30 available nights booked</p>
+          <div class="progress"><span style="width:76%"></span></div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-label">Average nightly rate <span class="info">i</span></div>
+          <div class="metric-value">₹4,465 <span class="trend neutral">→ 1.2%</span></div>
+          <p class="metric-note">Similar homes average ₹4,200</p>
+          <div class="metric-bottom"><span class="tiny-line purple">↗</span><span>₹265 above nearby listings</span></div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel revenue-panel">
+          <div class="panel-heading"><div><h2>Revenue & occupancy</h2><p>See how your earnings and booked nights move together.</p></div><button class="select-button">Monthly <span>⌄</span></button></div>
+          <div class="chart-legend"><span><i class="legend-revenue"></i> Revenue</span><span><i class="legend-occupancy"></i> Occupancy</span></div>
+          <div class="chart">
+            <div class="y-labels"><span>₹1.2L</span><span>₹90k</span><span>₹60k</span><span>₹30k</span><span>₹0</span></div>
+            <svg viewBox="0 0 600 220" preserveAspectRatio="none" role="img" aria-label="Revenue trend chart">
+              <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff5a5f" stop-opacity=".18"/><stop offset="1" stop-color="#ff5a5f" stop-opacity="0"/></linearGradient></defs>
+              <path class="gridline" d="M0 15H600 M0 65H600 M0 115H600 M0 165H600 M0 215H600"/>
+              <path d="M0 180 C40 165 50 145 100 155 S150 115 200 130 S250 92 300 105 S350 85 400 95 S450 48 500 65 S550 25 600 35 L600 215 L0 215Z" fill="url(#area)"/>
+              <path d="M0 180 C40 165 50 145 100 155 S150 115 200 130 S250 92 300 105 S350 85 400 95 S450 48 500 65 S550 25 600 35" fill="none" stroke="#ff5a5f" stroke-width="3" stroke-linecap="round"/>
+              <path d="M0 195 C50 188 50 175 100 180 S150 155 200 165 S250 140 300 150 S350 130 400 138 S450 115 500 122 S550 100 600 105" fill="none" stroke="#9b8af7" stroke-width="2.5" stroke-dasharray="5 5"/>
+              <circle cx="600" cy="35" r="5" fill="#ff5a5f" stroke="white" stroke-width="2"/>
+            </svg>
+            <div class="x-labels"><span>Sep 15</span><span>Sep 20</span><span>Sep 25</span><span>Sep 30</span><span>Oct 5</span><span>Oct 10</span><span>Oct 12</span></div>
+          </div>
+          <div class="chart-insight"><span class="insight-icon">✦</span><span><strong>Nice progress!</strong> Your revenue is up 12% this month, mostly because more nights are getting booked.</span></div>
+        </article>
+
+        <article class="panel pricing-panel" id="pricing">
+          <div class="panel-heading"><div><h2>Is your price competitive?</h2><p>Compare your nightly rate with similar stays nearby.</p></div><span class="pill">This week</span></div>
+          <div class="price-comparison">
+            <div class="price-row"><span class="price-dot your"></span><span>Your listing</span><strong>₹4,465</strong></div>
+            <div class="price-row"><span class="price-dot area"></span><span>Similar homes nearby</span><strong>₹4,200</strong></div>
+            <div class="price-row"><span class="price-dot top"></span><span>Top booked homes</span><strong>₹3,950</strong></div>
+          </div>
+          <div class="price-bar"><div class="bar-your" style="width:89%"></div><div class="bar-area" style="width:84%"></div><div class="bar-top" style="width:79%"></div></div>
+          <div class="pricing-alert"><div class="alert-icon">!</div><div><strong>You're priced 6% above similar homes</strong><p>Your views are healthy, but guests may be choosing lower-priced options.</p></div></div>
+          <button class="text-button" onclick="document.getElementById('recommendations').scrollIntoView({behavior:'smooth'})">See pricing suggestion <span>→</span></button>
+        </article>
+      </section>
+
+      <section class="content-grid lower-grid" id="performance">
+        <article class="panel funnel-panel">
+          <div class="panel-heading"><div><h2>From views to bookings</h2><p>Where potential guests drop off.</p></div><span class="pill">Last 30 days</span></div>
+          <div class="funnel">
+            <div class="funnel-step"><div class="funnel-label"><span>Listing views</span><strong>1,240</strong></div><div class="funnel-track"><span style="width:100%;background:#dce8fb"></span></div></div>
+            <div class="funnel-step"><div class="funnel-label"><span>Guests who checked dates</span><strong>310 <small>25%</small></strong></div><div class="funnel-track"><span style="width:25%;background:#b8cdf5"></span></div></div>
+            <div class="funnel-step"><div class="funnel-label"><span>Bookings</span><strong>23 <small>7.4%</small></strong></div><div class="funnel-track"><span style="width:7.4%;background:#ff8d91"></span></div></div>
+          </div>
+          <div class="small-insight"><span>↗</span> Your views are strong. Focus on turning more date searches into bookings.</div>
+        </article>
+        <article class="panel recommendations-panel" id="recommendations">
+          <div class="panel-heading"><div><h2>Your next best moves</h2><p>Simple actions that could help increase earnings.</p></div><span class="sparkle">✦</span></div>
+          <div class="recommendation">
+            <div class="rec-icon pink">₹</div><div class="rec-copy"><strong>Try ₹4,200 for weekdays</strong><p>You're above nearby listings. A small adjustment may help convert more views.</p><span class="rec-impact">Potential: more bookings</span></div><button class="apply-button" onclick="applyPrice(this)">Apply</button>
+          </div>
+          <div class="recommendation">
+            <div class="rec-icon lavender">◷</div><div class="rec-copy"><strong>Weekend demand is rising</strong><p>A local event is driving more searches for Oct 24–25. Consider raising your weekend rate.</p><span class="rec-impact">Potential: higher nightly earnings</span></div><button class="outline-button" onclick="showToast('Weekend pricing suggestion opened')">Review</button>
+          </div>
+          <div class="recommendation">
+            <div class="rec-icon mint">✓</div><div class="rec-copy"><strong>Keep your 4.89 rating strong</strong><p>Guests love your cleanliness and check-in experience. Keep highlighting these in your listing.</p><span class="rec-impact">Protect your conversion</span></div><button class="outline-button" onclick="showToast('Review insights opened')">Details</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel calendar-panel" id="calendar">
+        <div class="panel-heading"><div><h2>Upcoming booking outlook</h2><p>Spot slower dates before they turn into empty nights.</p></div><button class="select-button">October 2026 <span>⌄</span></button></div>
+        <div class="calendar-head"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div>
+        <div class="calendar-days">
+          <div class="day muted">28</div><div class="day muted">29</div><div class="day muted">30</div><div class="day">1</div><div class="day booked">2<small>Booked</small></div><div class="day booked">3<small>Booked</small></div><div class="day booked">4<small>Booked</small></div>
+          <div class="day booked">5<small>Booked</small></div><div class="day booked">6<small>Booked</small></div><div class="day">7</div><div class="day booked">8<small>Booked</small></div><div class="day booked">9<small>Booked</small></div><div class="day booked">10<small>Booked</small></div><div class="day booked">11<small>Booked</small></div>
+          <div class="day booked">12<small>Booked</small></div><div class="day booked">13<small>Booked</small></div><div class="day booked">14<small>Booked</small></div><div class="day">15</div><div class="day slow">16<small>Low demand</small></div><div class="day slow">17<small>Low demand</small></div><div class="day booked">18<small>Booked</small></div>
+          <div class="day booked">19<small>Booked</small></div><div class="day">20</div><div class="day slow">21<small>Low demand</small></div><div class="day">22</div><div class="day event">23<small>Event ↑</small></div><div class="day event">24<small>Event ↑</small></div><div class="day event">25<small>Event ↑</small></div>
+          <div class="day">26</div><div class="day booked">27<small>Booked</small></div><div class="day">28</div><div class="day booked">29<small>Booked</small></div><div class="day">30</div><div class="day">31</div><div class="day muted">1</div>
+        </div>
+        <div class="calendar-legend"><span><i class="legend-booked"></i> Booked</span><span><i class="legend-slow"></i> Low demand</span><span><i class="legend-event"></i> Local event / high demand</span></div>
+      </section>
+      <footer>Hostwise concept dashboard · Sample data for product demonstration · Not affiliated with Airbnb</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

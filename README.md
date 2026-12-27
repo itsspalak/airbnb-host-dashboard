@@ -2,6 +2,8 @@
 
 A responsive front-end prototype for an Airbnb host pricing and revenue assistant. It uses illustrative/sample data and is not connected to Airbnb.
 
+**Live demo:** https://itsspalak.github.io/airbnb-host-dashboard/
+
 ## Run locally in VS Code
 1. Download and unzip this project.
 2. Open the `airbnb-host-dashboard` folder in VS Code.

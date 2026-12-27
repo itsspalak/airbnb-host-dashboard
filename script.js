@@ -7,7 +7,7 @@ function showToast(message) {
 }
 function applyPrice(button) {
   button.textContent = 'Applied ✓';
-  button.style.background = '#25845b';
+  button.style.background = 'var(--green)';
   button.disabled = true;
   showToast('Suggested weekday price of ₹4,200 applied to this demo listing.');
 }
